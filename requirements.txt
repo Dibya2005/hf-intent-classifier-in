@@ -1,0 +1,14 @@
+torch
+transformers
+datasets
+evaluate
+accelerate
+huggingface_hub
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
+sentence-transformers
+gradio

@@ -1,0 +1,8 @@
+metric,value
+minimum_token_count,5.0
+maximum_token_count,76.0
+average_token_count,16.38
+median_token_count,14.0
+truncated_at_32,82.0
+truncated_at_64,2.0
+truncated_at_128,0.0

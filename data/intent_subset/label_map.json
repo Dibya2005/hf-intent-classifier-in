@@ -1,0 +1,36 @@
+{
+    "id_to_label": {
+        "0": "activate_my_card",
+        "1": "card_arrival",
+        "2": "card_linking",
+        "3": "lost_or_stolen_card",
+        "4": "pending_transfer",
+        "5": "declined_cash_withdrawal",
+        "6": "wrong_exchange_rate_for_cash_withdrawal",
+        "7": "beneficiary_not_allowed",
+        "8": "top_up_reverted",
+        "9": "supported_cards_and_currencies",
+        "10": "card_not_working",
+        "11": "pending_top_up",
+        "12": "declined_transfer",
+        "13": "reverted_card_payment",
+        "14": "automatic_top_up"
+    },
+    "label_to_id": {
+        "activate_my_card": 0,
+        "card_arrival": 1,
+        "card_linking": 2,
+        "lost_or_stolen_card": 3,
+        "pending_transfer": 4,
+        "declined_cash_withdrawal": 5,
+        "wrong_exchange_rate_for_cash_withdrawal": 6,
+        "beneficiary_not_allowed": 7,
+        "top_up_reverted": 8,
+        "supported_cards_and_currencies": 9,
+        "card_not_working": 10,
+        "pending_top_up": 11,
+        "declined_transfer": 12,
+        "reverted_card_payment": 13,
+        "automatic_top_up": 14
+    }
+}

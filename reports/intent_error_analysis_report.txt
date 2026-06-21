@@ -1,0 +1,43 @@
+================================================================================
+INTENT CLASSIFICATION: FINAL ERROR ANALYSIS REPORT
+================================================================================
+
+1. NUMBER OF WRONG PREDICTIONS
+Across our test dataset, the models yielded the following total error counts:
+- BERT-Tiny           : 52 errors
+- Linear SVM          : 56 errors
+- Logistic Regression : 68 errors
+- Random Forest       : 82 errors
+
+Notably, there is a core set of 23 "Fundamentally Difficult" queries that every single model failed to classify correctly, indicating deep ambiguities in the training data itself.
+
+2. MOST CONFUSED CLASS PAIRS
+Based on the BERT-Tiny error distribution, the model struggles most with distinguishing the following intents:
+- True: 'pending_top_up' was predicted as 'top_up_reverted' (4 times)
+- True: 'supported_cards_and_currencies' was predicted as 'fiat_currency_support' (3 times)
+- True: 'beneficiary_not_allowed' was predicted as 'failed_transfer' (2 times)
+- True: 'compromised_card' was predicted as 'reverted_card_payment' (2 times)
+
+3. EXAMPLES OF HIGH-CONFIDENCE MISTAKES
+Even when BERT-Tiny was highly confident in its prediction, it still made contextual errors:
+- Text: "I have some transactions on my account I did not make. Can you cancel my card and prevent further use."
+  Predicted: request_refund (78.85% Confidence) | Actual: compromised_card
+
+- Text: "What is my money worth in other countries?"
+  Predicted: country_support (75.50% Confidence) | Actual: exchange_rate
+
+- Text: "I am travelling and I tried to withdraw cash but didn't get what I was supposed to get."
+  Predicted: declined_cash_withdrawal (73.65% Confidence) | Actual: wrong_exchange_rate_for_cash_withdrawal
+
+4. POSSIBLE CAUSES
+Upon reviewing the high-confidence errors and the queries failed by all models, the mistakes primarily stem from three issues:
+- Keyword Hijacking: The models trigger too heavily on specific vocabulary. For example, seeing the word "countries" automatically biases the model toward 'country_support', ignoring the broader context about the "worth" of the money (exchange rate).
+- Multi-Intent Queries: When a user asks two things at once (e.g., "transactions I did not make" AND "cancel my card"), the classifier splits its attention and often guesses 'request_refund' rather than treating it as a 'compromised_card' emergency.
+- Overlapping Semantic Boundaries: Classes like 'supported_cards_and_currencies' and 'fiat_currency_support' are virtually indistinguishable to a customer. Similarly, a transfer to a crypto account failing ('beneficiary_not_allowed') is incredibly hard to distinguish from a generic 'failed_transfer'.
+
+5. WHAT CAN BE IMPROVED
+To improve the model for Version 2.0, the following actions should be taken:
+- Data Merging: We should merge highly overlapping classes that serve the same business purpose (e.g., merging the various "failed/declined transfer" intents into a single category that prompts the user for more details).
+- Fix Human Labeling Errors: A review of the data reveals likely human annotation errors in the ground truth (e.g., "How much does it cost in fees to use your card?" being labeled as 'order_physical_card'). Cleaning the training data will immediately boost accuracy.
+- Data Augmentation: We need to inject more diverse, conversational training examples for the 23 fundamentally difficult queries so the transformer can learn the subtle boundaries between them.
+================================================================================

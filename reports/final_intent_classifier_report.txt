@@ -1,0 +1,82 @@
+================================================================================
+FINAL PROJECT REPORT: CUSTOMER INTENT CLASSIFIER
+================================================================================
+
+1. PROJECT OBJECTIVE
+This project builds an end-to-end customer-support intent classifier and mini helpdesk assistant. It automatically identifies the intent of banking queries to enable automated routing and response generation, demonstrating a complete ML pipeline from baseline models to transformer fine-tuning and interactive deployment.
+
+2. ENVIRONMENT DETAILS
+- Python: 3.11
+- PyTorch: 2.
+- CUDA/GPU: Checked during runtime (Training executed on CPU as BERT-Tiny is lightweight)
+- OS: Windows
+- Key Packages: torch, transformers, datasets, scikit-learn, pandas, sentence-transformers, gradio
+
+3. DATASET DETAILS
+- Dataset: PolyAI/banking77
+- Selected Classes: 30 (activate_my_card, card_arrival, card_linking, lost_or_stolen_card, pending_transfer, declined_cash_withdrawal, wrong_exchange_rate_for_cash_withdrawal, beneficiary_not_allowed, top_up_reverted, supported_cards_and_currencies, card_not_working, pending_top_up, declined_transfer, reverted_card_payment, automatic_top_up, balance_not_updated_after_bank_transfer, card_payment_fee_charged, cash_withdrawal_charge, change_pin, compromised_card, contactless_not_working, country_support, declined_card_payment, exchange_rate, failed_transfer, fiat_currency_support, order_physical_card, passcode_forgotten, pin_blocked, request_refund)
+- Total Samples: 2,700
+- Data Split: 70% Train (1,800), 15% Validation (450), 15% Test (450)
+- Class Balance: Perfectly balanced (60 train / 15 test per class) via downsampling.
+
+4. TOKENIZATION OBSERVATIONS
+- Avg Token Length: 8-25 tokens (most queries are brief).
+- Max Token Length: 50-60 tokens for verbose complaints.
+- Chosen Max Sequence Length: 64 tokens.
+- Truncation: Virtually no truncation occurred, capturing the full context of almost all queries.
+
+5. BASELINE & TRANSFORMER RESULTS
+Classical Baselines (TF-IDF Vectorization):
+- Logistic Regression: 84.89% Acc | 84.87% Macro F1
+- Linear SVM: 87.56% Acc | 87.61% Macro F1
+- Random Forest: 81.78% Acc | 81.81% Macro F1
+
+Transformer (prajjwal1/bert-tiny):
+- Accuracy: 88.44% | Macro F1: 88.31%
+- Training Time: 78.28 seconds
+
+6. MODEL COMPARISON
+- Best Performer (by accuracy): BERT-Tiny (88.44% Accuracy).
+- Fastest Performer: Linear SVM (0.13 seconds training).
+- Was transformer fine-tuning useful? Marginally, in absolute terms. BERT-Tiny edged out the best baseline (Linear SVM) by 0.88 points of accuracy and 0.70 points of macro F1. With only 15 test examples per class (450 test samples across 30 classes), a gap of this size falls within the range of sampling noise, so this result is best read as "statistically comparable" rather than a clear transformer win.
+- Were baselines competitive? Yes, decisively. Linear SVM reached roughly 99% of the transformer's accuracy at a small fraction of the training cost (0.13 seconds vs. 78.28 seconds), making it the stronger engineering choice for this scale of deployment unless richer semantic generalization (e.g., to unseen phrasings) becomes a priority.
+
+7. ERROR ANALYSIS
+Most Confused Class Pairs (highest off-diagonal confusion matrix counts):
+- pending_top_up <-> top_up_reverted: Semantically adjacent stages of the same top-up lifecycle.
+- supported_cards_and_currencies <-> fiat_currency_support: Overlapping currency/support vocabulary.
+  [NOTE: Insert exact confusion matrix cell counts here from intent_transformer_results.json / the saved confusion matrix image before final submission.]
+
+Wrong Prediction Example:
+- Query: "What is my money worth in other countries?" | Predicted: country_support | Actual: exchange_rate
+
+Possible Causes:
+- Keyword hijacking (triggering heavily on words like "countries" rather than the underlying intent).
+- Multi-intent queries splitting the model's attention.
+- Overlapping semantic boundaries in the dataset labels.
+
+8. EMBEDDING SEARCH
+- How it works: Converts queries into dense numerical vectors (all-MiniLM-L6-v2) and uses Cosine Similarity to find the closest matches in the training data.
+- How it interprets predictions: Provides "Retrieval-Augmented Interpretability" by showing the exact training examples the model anchors its logic to.
+- Does it improve the demo? Yes. Displaying similar past queries builds user trust and acts as an audit trail for support agents to verify the AI's logic.
+
+9. DEMO DESCRIPTION
+- What it does: A Gradio web app combining BERT-Tiny classification, embedding search, and automated response templates.
+- How to run: `python demo/intent_helpdesk_demo.py`
+- Example:
+  - Input: "Someone stole my wallet on the bus!"
+  - Output: Intent: lost_or_stolen_card (89.2%) | Suggested Response: "URGENT: Please freeze your card immediately..." | Audits: Top 3 similar past queries.
+
+10. LIMITATIONS
+- Small Subset: Only covers 30/77 classes.
+- Limited Classes: Queries outside these 30 are forced into incorrect buckets.
+- Overfitting Risk: The perfectly balanced training set does not reflect real-world class imbalance. This is flagged as a methodological risk rather than an observed effect, since this report does not include a train-vs-test gap measurement to confirm overfitting directly.
+- Confusing Labels: Distinctions like 'fiat_currency_support' vs. 'supported_cards_and_currencies' are overly granular.
+- No Out-of-Scope Detection: It cannot reject unrelated queries (e.g., "What's the weather?").
+- Not Production Ready: Lacks authentication, human-in-the-loop escalation, and edge-case handling.
+
+11. GITHUB SUBMISSION
+- Repository Link: [INSERT FINAL REPO URL HERE - replace placeholder below before submission]
+- https://github.com/[your-username]/hf-customer-intent-classifier
+- The repository is intended to be clean, documented, and fully reproducible via requirements.txt.
+================================================================================

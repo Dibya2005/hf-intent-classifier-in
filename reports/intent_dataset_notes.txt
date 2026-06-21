@@ -1,0 +1,24 @@
+================================================================================
+DATASET NOTES: PolyAI/banking77
+================================================================================
+
+1. WHAT THE DATASET CONTAINS
+The PolyAI/banking77 dataset contains thousands of customer service queries gathered from online banking systems. Each query consists of a short text snippet written by a user (e.g., "Why was my card declined?") which is mapped to a highly specific category label.
+
+2. WHAT INTENT CLASSIFICATION MEANS
+Intent classification is a Natural Language Processing (NLP) task where an algorithm analyzes text input to determine the user's underlying goal or purpose (their "intent"). In a real-world business context, this is typically used to route customer support tickets to the correct department or to trigger specific automated chatbot responses.
+
+3. HOW MANY INTENT CLASSES EXIST
+The full, original dataset contains exactly 77 distinct intent classes. 
+
+4. WHICH CLASSES LOOK SIMILAR OR CONFUSING
+Because the dataset is so incredibly granular, many classes have overlapping semantics which makes classification challenging. Examples of highly similar classes include:
+- 'card_arrival' vs. 'card_delivery_estimate'
+- 'declined_card_payment' vs. 'declined_cash_withdrawal'
+- 'top_up_failed' vs. 'top_up_reverted' vs. 'pending_top_up'
+- 'lost_or_stolen_card' vs. 'compromised_card'
+- 'exchange_rate' vs. 'card_payment_wrong_exchange_rate'
+
+5. WHY THIS TASK IS MORE DIFFICULT THAN SIMPLE SENTIMENT CLASSIFICATION
+Sentiment analysis usually categorizes text into 2 or 3 broad buckets (Positive, Negative, Neutral). The model only needs to detect general tone or emotion words. Intent classification on the banking77 dataset requires the model to differentiate between 77 highly specific, semantically similar buckets. The model cannot just look for a keyword like "declined"—it must fully understand the syntactic context to know *what* was declined (a card, cash, or a transfer) in order to make the correct prediction.
+================================================================================

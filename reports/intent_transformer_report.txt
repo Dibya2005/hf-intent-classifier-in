@@ -1,0 +1,37 @@
+================================================================================
+TRANSFORMER FINE-TUNING REPORT (TASK 6)
+================================================================================
+
+1. MODEL USED
+The model used for this task was `prajjwal1/bert-tiny`. It is a highly compressed version of the original BERT architecture, containing only 2 layers and 128 hidden dimensions. It was chosen because its small size (4.4 million parameters) allows it to train rapidly on a standard CPU without requiring an expensive GPU.
+
+2. DATASET SPLIT USED
+The dataset used was the balanced 30-class intent subset created in earlier tasks. Because the test set must remain unseen until final evaluation, a 15% validation split was dynamically carved out of the training data. The split sizes were: Train (1,800 rows), Validation (450 rows, used for early stopping), and Test (450 rows).
+
+3. HYPERPARAMETERS
+Because BERT-Tiny is a low-capacity model, it requires slightly more aggressive hyperparameters than a standard BERT model to properly learn:
+- Epochs: 15 (with Early Stopping patience of 3)
+- Batch Size: 32
+- Learning Rate: 3e-4 (higher than standard BERT)
+- Max Sequence Length: 64
+- Weight Decay: 0.01 
+- Warmup Ratio: 0.1
+
+4. TRAINING TIME
+The model completed training in just 78.28 seconds. It processed roughly 293 samples per second.
+
+5. EVALUATION RESULTS
+The fine-tuned transformer achieved strong results on the held-out test set:
+- Accuracy: 88.44%
+- Macro F1-Score: 88.31%
+While performance was high overall, the model struggled with a few specific overlapping classes. The lowest-performing intents were `pending_top_up` (F1=0.692) and `supported_cards_and_currencies` (F1=0.696), indicating that the vocabulary users use for these intents is highly ambiguous or overlaps with other classes.
+
+6. PROBLEMS FACED
+Several technical hurdles occurred when setting up the Hugging Face pipeline:
+- Tokenizer Backend: The `AutoTokenizer` failed because the environment lacked the Rust-based `sentencepiece` and `tiktoken` libraries. This was solved by explicitly calling the Python-based `BertTokenizer`.
+- Missing Config Keys: The `AutoModelForSequenceClassification` failed to load because the older bert-tiny `config.json` lacked a "model_type" key. This was fixed by explicitly using the `BertForSequenceClassification` class.
+- API Updates: The script initially crashed because the `Trainer` API recently deprecated the `tokenizer` argument and now strictly requires the `accelerate` library to manage PyTorch device placement. 
+
+7. WHAT I LEARNED FROM FINE-TUNING
+I learned that tokenization is the critical bridge between raw text and deep learning mathematics, acting as a translator dictionary. I also learned that smaller transformer models are highly sensitive to hyperparameter choices (like needing a higher learning rate). Finally, I learned how to debug complex library abstractions (like Hugging Face's "Auto" classes) by forcing them to use specific, explicit architectural classes when configuration files are broken.
+================================================================================

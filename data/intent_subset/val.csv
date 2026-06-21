@@ -1,0 +1,257 @@
+text,label_id,label_name
+Why am I not able to withdraw cash from this ATM?,5,declined_cash_withdrawal
+I tried to use my card to withdrawal money from the ATM in Notting Hill but it didn't work. This is the first time I've tried using it. Is my card working?,5,declined_cash_withdrawal
+I tried to buy something online yesterday and was told declined. I got the same error today after trying again. What is the problem?,12,declined_transfer
+"My top up did not show up as shown and my money has disappeared, can you help me fix this glitch problem?",8,top_up_reverted
+It looks like my top-up was cancelled,8,top_up_reverted
+I wanted to know why my transaction didn't go through.,12,declined_transfer
+Why couldn't I transfer to a beneficiairy?,7,beneficiary_not_allowed
+can you assist me with the auto top up ?,14,automatic_top_up
+Can you help me retrieve my card?,3,lost_or_stolen_card
+I did not get the right amount of money when I used a different country's currency.,6,wrong_exchange_rate_for_cash_withdrawal
+My card needs to be activated asap,0,activate_my_card
+Why was my withdrawal declined,5,declined_cash_withdrawal
+Why did I get a message saying that my transfer is not possible?  I have done this before no problem.  Please fix.,7,beneficiary_not_allowed
+Will it automatically top-up money if there isn't a lot left?,14,automatic_top_up
+Can I have a auto top-up when my account is short?,14,automatic_top_up
+I seem to be unable to make any transactions.,10,card_not_working
+Why wasn't my top-up accepted and where did that money go? At first it said it was confirmed but now I can't find it.,8,top_up_reverted
+Why couldn't I get cash from an ATM?,5,declined_cash_withdrawal
+My transfer got declined.,12,declined_transfer
+I would like to reactivate a card and wondered if that could be done?,2,card_linking
+I will be traveling.  Can I add money automatically?,14,automatic_top_up
+What currencies are accepted to add money?,9,supported_cards_and_currencies
+Why does my top up say still pending when I used my card to do it.,11,pending_top_up
+Why did my transfer get declined?,12,declined_transfer
+I think my card is broke it's not working anymore,10,card_not_working
+What are my payment options?,9,supported_cards_and_currencies
+Can you look into my top up please.  I made it over three hours ago and yet it's still pending.,11,pending_top_up
+What can I do if I lost my card?,3,lost_or_stolen_card
+I bought something on line a and the seller hasn't received the money I sent could you please tell me how long an EU transfer takes?,4,pending_transfer
+Where can I find the auto-top up feature?,14,automatic_top_up
+I've been waiting for over an hour for a top up to go through.  How long is this supposed to take?  I really need this money.,11,pending_top_up
+Why could my transfer have been declined?,12,declined_transfer
+how do I link a card I already have?,2,card_linking
+"Hello, my transfers are getting failed continuously, in spite of the fact that all the recipient details are correct. Please advise.",12,declined_transfer
+The exchange rate you gave me for my cash withdrawal is wrong,6,wrong_exchange_rate_for_cash_withdrawal
+Can you help me track my card?,1,card_arrival
+My card has been found. Is there any way for me to put it back into the app?,2,card_linking
+Are US credit cards accepted?,9,supported_cards_and_currencies
+What cards and currencies can I use?,9,supported_cards_and_currencies
+I still don't have my card after 2 weeks.  What should I do?,1,card_arrival
+How do I make my card show up in the app?,2,card_linking
+i have not received my card,1,card_arrival
+What US credit cards do you accept?,9,supported_cards_and_currencies
+How do I turn on my new card?,0,activate_my_card
+Why has my transfer been declined?,12,declined_transfer
+"I cant find my card, it's gone.",3,lost_or_stolen_card
+"While transferring money, its getting error out as my transfer is not possible. Please help me in this as earlier i was able to do it successfully.",7,beneficiary_not_allowed
+I think my card is lost.  What do I do?,3,lost_or_stolen_card
+"My transfer is pending, why?",4,pending_transfer
+I am unable to use my card for some reason.,10,card_not_working
+My card is missing.  Please help.,3,lost_or_stolen_card
+I have a new card and I can't add money to it.  I tried about 30 minutes ago and it is still pending.  What do I do?,11,pending_top_up
+What are the steps that I need to take to activate a new card?,0,activate_my_card
+How do I activate my card that just arrived?,0,activate_my_card
+"After I got my cash, I found out my exchange rate was wrong.",6,wrong_exchange_rate_for_cash_withdrawal
+Could you tell me why my cash withdrawal was declined?,5,declined_cash_withdrawal
+How do i set up auto top-up?,14,automatic_top_up
+How do I link the new card?,2,card_linking
+"I tried to withdraw cash, but got declined!",5,declined_cash_withdrawal
+I was needing you to see if the exchange rate is correct from when i got cash,6,wrong_exchange_rate_for_cash_withdrawal
+"Please check my Card. As Withdrawal was working fine so far, but this morning suddenly got declined. Can you please check the problem?",5,declined_cash_withdrawal
+Where can I located the auto-top up option?,14,automatic_top_up
+I've tried looking for the auto-top up option on your website and I can't seem to find it. Can you help me?,14,automatic_top_up
+"I think something is wrong with your top up.  I've been waiting a little over an hour for this to go through, can you send it through for me?",11,pending_top_up
+The app reverted my top off.,8,top_up_reverted
+What on earth is up with the exchange rate! This should have been a much higher amount of cash,6,wrong_exchange_rate_for_cash_withdrawal
+Is there a reason that my top-up is still pending?,11,pending_top_up
+"I need support options, I want to top my card",9,supported_cards_and_currencies
+My money disappeared! Please help??,8,top_up_reverted
+What do I do if my card has been lost or stolen?,3,lost_or_stolen_card
+I got a new card and can't find where to link it.,2,card_linking
+"What does it mean when a transfer is ""pending""?",4,pending_transfer
+How do I link one of your card that I already have?,2,card_linking
+How do I report my card stolen?,3,lost_or_stolen_card
+how do I top up my money automatically,14,automatic_top_up
+I recently purchased something and the seller says my money has not arrived yet. It was in EU's. How long does this take?,4,pending_transfer
+Tried using my ATM card earlier at one of your locations for the first time.  It didn't work.  What is going on?,5,declined_cash_withdrawal
+Is there a auto top-up option?,14,automatic_top_up
+My card doesn't work.,10,card_not_working
+What is the tracking number for the card you sent?,1,card_arrival
+Why won't my top up go through?,8,top_up_reverted
+How do I deal with a stolen card?,3,lost_or_stolen_card
+My account says I have a pending transfer.,4,pending_transfer
+The application reverted my top-up.,8,top_up_reverted
+When will my top-up happen?,11,pending_top_up
+Can it add money automatically while travelling,14,automatic_top_up
+Can you tell me why I was declined from getting cash?,5,declined_cash_withdrawal
+I'm still waiting for a money transfer to show.,4,pending_transfer
+"How long does it take to activate the card, as it does not look like its working?",0,activate_my_card
+I tried using my card at multiple vendors and now it's not working.,10,card_not_working
+"My card arrived but I need to make it work in the app, how do I do that?",2,card_linking
+I am trying to complete a transfer but I keep getting an error message.,7,beneficiary_not_allowed
+Could I get tracking on the card?,1,card_arrival
+Would you be so kind as to activate my card? Thanks,0,activate_my_card
+"My new card has arrived, what's the activation procedure?",0,activate_my_card
+I would like to reactivate my card.,2,card_linking
+"If my top-up didn't transfer, what went wrong?",8,top_up_reverted
+What do I need to do in order to use my card I just got?,0,activate_my_card
+Which cards and currencies are supported?,9,supported_cards_and_currencies
+I know I'm getting a new card but would like know when I can expect to receive it.,1,card_arrival
+For what reason was my transfer declined?,12,declined_transfer
+How can I get funds into my account from my American Express?,9,supported_cards_and_currencies
+I am trying to exchange crypto and it's not working. Tell me how to fix this.,7,beneficiary_not_allowed
+why was a transfer declined,12,declined_transfer
+Reverted top up,8,top_up_reverted
+"Hello, I went ahead and checked my account details to be sure, and they are definitely correct.  I've had a transfer pending for a while, and I can't understand why it hasn't gone through yet.",4,pending_transfer
+What's the time frame on EU transfers? I purchased something a couple of days ago but the seller hasn't received my payment.,4,pending_transfer
+Why did my payment get declined?,12,declined_transfer
+Can I add a card that I just found (again) to the app?,2,card_linking
+What currencies and methods can i use to top up my account?,9,supported_cards_and_currencies
+My top-up has been reverted and I would like to know why.,8,top_up_reverted
+I ordered my card 2 weeks ago and it still isn't here? What do I do?,1,card_arrival
+I couldn't make a transfer because it was declined,12,declined_transfer
+Can I add a card back to the app?,2,card_linking
+"I would like to top up via credit card, which credit cards do you support?",9,supported_cards_and_currencies
+Please help me with my card.  It won't activate.,0,activate_my_card
+My top is still pending.,11,pending_top_up
+I have found my lost or stolen card. Is there a way I can link the card with my account through my app again?,2,card_linking
+maximum how many days get the courier?,1,card_arrival
+My card is gone I think it was stolen,3,lost_or_stolen_card
+how can i add money from my amex card,9,supported_cards_and_currencies
+Is there a problem with the top up system? My transaction hasn't gone through properly,11,pending_top_up
+"i need help, i lost my card",3,lost_or_stolen_card
+I got cash abroad and need to check the exchange rate,6,wrong_exchange_rate_for_cash_withdrawal
+"My top up hasn't worked, it's been stuck in pending for the last couple hours",11,pending_top_up
+the transfer went through but now it has been pending for quite a while. i need this to go through already,4,pending_transfer
+Will my transfer be done soon?,4,pending_transfer
+"I would like to activate my card to use now, can you help me?",0,activate_my_card
+Card activation steps,0,activate_my_card
+What's taking my top-up so long?,11,pending_top_up
+I'm looking for a machine of yours that will provide me cash from my home country. I went on holiday and don't have any cash on me. Will your machine charge me extra to do this?,6,wrong_exchange_rate_for_cash_withdrawal
+I lost my card. Can you help me?,3,lost_or_stolen_card
+Why did a transfer get declined?,12,declined_transfer
+I am getting continuous failure for all my transfers. I have cross checked each recipient detail again and again and everything is correct.,12,declined_transfer
+I withdrew cash and I think the exchange rate is wrong.,6,wrong_exchange_rate_for_cash_withdrawal
+Please let me know what currency I can use to top up my account?,9,supported_cards_and_currencies
+i noticed that the funds were returned to my bank account. What happened?,8,top_up_reverted
+Can I setup top ups in advance?,14,automatic_top_up
+Is my transfer pending?,4,pending_transfer
+"Is my card working? It's the first time I tried using it I tried to get money out of an ATM, but got nothing.",5,declined_cash_withdrawal
+Why won't the machine accept my card anymore?,10,card_not_working
+I lost track of my card,3,lost_or_stolen_card
+Where to check top ups pending?,11,pending_top_up
+Why is this beneficiary being rejected?,7,beneficiary_not_allowed
+How do I link an existing card?,2,card_linking
+Are you able to guide me to my card's location?,3,lost_or_stolen_card
+I went to top up and it is no longer there.  Was it sent back?,8,top_up_reverted
+My card doesn't seem to work anymore,10,card_not_working
+"Hi, I am on vacation in Spain and someone stole my bag with my phone and wallet with cards and everything. Can you block it ASAP and then I want to order a new one also ASAP.",3,lost_or_stolen_card
+Do you accept any card and currency?,9,supported_cards_and_currencies
+i tried to do a transfer to an account but it didn't work,7,beneficiary_not_allowed
+I tried to use my card today in the restaurant but it didn't work and just got declined. What's wrong?,10,card_not_working
+What is the expected delivery date of my card?,1,card_arrival
+I got my new card where do I go to activate it?,0,activate_my_card
+"I have a US credit card, will you accept it?",9,supported_cards_and_currencies
+Can I track when my card will be delivered?,1,card_arrival
+"Hey I want to buy some crypto but the app doesn't allow me to! What's the issue, I really want to exchange this",7,beneficiary_not_allowed
+How do I check security settings using the app?,10,card_not_working
+Tell me how to go about activating my new card?,0,activate_my_card
+"This is frustrating, I'm at work and my transfers are not going through. I keep getting an error message, I do not have time for this.",7,beneficiary_not_allowed
+Why does my transfer still say it is pending?,4,pending_transfer
+How low does the balance have to be before the system updates?,14,automatic_top_up
+My card no longer works.,10,card_not_working
+My beneficiary is unable to transact,7,beneficiary_not_allowed
+I need to make a transfer but it keeps getting declined I need Help!,12,declined_transfer
+Has my top-up gone through?,8,top_up_reverted
+I keep getting an error message when I'm trying to transfer funds! Why aren't you accepting that?,7,beneficiary_not_allowed
+Why did I only receive this much currency?,6,wrong_exchange_rate_for_cash_withdrawal
+Will a beneficiary not accept a transfer?,7,beneficiary_not_allowed
+I would like to add money to my account through my American Express.,9,supported_cards_and_currencies
+Can I reactivate my lost card that I found this morning in my jacket pocket?,2,card_linking
+Why can't I withdraw money?,5,declined_cash_withdrawal
+"I found my card, am I able to put it back into the app?",2,card_linking
+Report stolen card,3,lost_or_stolen_card
+what currencies can i use to add money to my account,9,supported_cards_and_currencies
+When will my top up be applied?,11,pending_top_up
+Can I put my old card back in the app?,2,card_linking
+"Can I get money in my home currency at some ATM? I'm on holiday and am a bit concerned because I don't have any cash with me, it is possible to withdraw here already without any additional cost?",6,wrong_exchange_rate_for_cash_withdrawal
+Do you have a tracking number for the card I was sent?,1,card_arrival
+My card hasn't been working for even small transactions today.,10,card_not_working
+What is the reason that my top-up is still pending?,11,pending_top_up
+Can you freeze my card it was stolen,3,lost_or_stolen_card
+In a recent withdrawal I received less cash than I expected to receive.  Did someone make an error with the exchange rate?,6,wrong_exchange_rate_for_cash_withdrawal
+I have been trying to exchange this for crypto but the app won't work could you please help me?,7,beneficiary_not_allowed
+"When I got my cash, the amount was not what it should have been, based on the exchange rate.",6,wrong_exchange_rate_for_cash_withdrawal
+I'm confused as to why my transfer is still listed as pending on the website.,4,pending_transfer
+"Card has been received, how will it show up on the app?",2,card_linking
+Do you offer free ATM withdrawals of ones hometown currency while on holiday?,6,wrong_exchange_rate_for_cash_withdrawal
+How long does it take for a new card to ship?,1,card_arrival
+How do I activate a card I received?,0,activate_my_card
+My transfer is still pending,4,pending_transfer
+Why does my transfer keep generating an error message?,7,beneficiary_not_allowed
+How can it be that my Card is not functioning anymore?,10,card_not_working
+Why can't I transfer to a beneficiary?,7,beneficiary_not_allowed
+The withdrawal was declined I am unsure as to why this happened?,5,declined_cash_withdrawal
+I tried to transfer but it was declined,12,declined_transfer
+Can I track the card that you sent me in the mail?,1,card_arrival
+Something's wrong my card won't work.,10,card_not_working
+beneficiary transfer problems?,7,beneficiary_not_allowed
+I did a transfer but it is still pending.,4,pending_transfer
+I didnt get the correct exchange rate for getting cash,6,wrong_exchange_rate_for_cash_withdrawal
+How long does it take for pending to go through,4,pending_transfer
+What should I do if I lost my card?,3,lost_or_stolen_card
+I attempted to top up my account but it's been frozen in a pending state for well over an hour now! Is this normal? I'm a new customer and this is my first time doing this. I assumed it would be done quicker than this.,11,pending_top_up
+Help me activate my card.,0,activate_my_card
+My card hasn't came in the mail yet?,1,card_arrival
+How do I use auto top up?,14,automatic_top_up
+Why do you keep declining my transfers?it was always been working really well so far but when I tried to buy something just now the card got declined . I tried couple of times already  but same thing is happening.,12,declined_transfer
+Will I be able to track the card that was sent to me?,1,card_arrival
+It won't let me activate my card.,0,activate_my_card
+Am I able to use my American Express to add money to my account balance?,9,supported_cards_and_currencies
+I think I was charged a different exchange rate than what was posted at the time.,6,wrong_exchange_rate_for_cash_withdrawal
+I got my new card but I am not sure if it need s activated and how?,0,activate_my_card
+Can I track the card you sent to me?,1,card_arrival
+"Out of the blue, my card stopped working.",10,card_not_working
+Has my top up been reverted?,8,top_up_reverted
+I can't seem to figure out why my transfers are getting declined.,12,declined_transfer
+Why can't I withdraw cash from this ATM?,5,declined_cash_withdrawal
+I'm still waiting for my top-up to go through,11,pending_top_up
+Shouldn't my new card be here by now?,1,card_arrival
+"Would you please check my Card. As Withdrawal was working fine so far, but this morning suddenly got declined. Can you please check the problem?",5,declined_cash_withdrawal
+Which currencies do you accept for adding money?,9,supported_cards_and_currencies
+What's wrong with my card? The clerk at the grocery store said it was declined.,10,card_not_working
+What's the problem? I thought you offered crypto top up. This doesn't appear to be working at all. My money has now vanished from my account.,8,top_up_reverted
+What should I do if my card doesn't work?,10,card_not_working
+Why am I having trouble withdrawing cash?,5,declined_cash_withdrawal
+Why wasn't my payment to beneficiary X approved?,7,beneficiary_not_allowed
+I tried to do a transfer but I got a message that it was declined.,12,declined_transfer
+It's been a week since I ordered my card and it's not here. Please help?,1,card_arrival
+Should my top-up be completed by now?,11,pending_top_up
+Why isn't top-up working? My top-up money disappeared after I saw that it was successfully transferred. Is it gone? Where did it go?,8,top_up_reverted
+"When I got cash, the exchange rate applied was wrong.",6,wrong_exchange_rate_for_cash_withdrawal
+"Please help me, as my topup amount has been reverted, i did it correctly. I think there is some defect in system.",8,top_up_reverted
+"How long does a transfer to another country normally take? I check over and over again and see that my transfer is still pending. It's 2018, nothing should take this long. I have confirmed my account information, so there is no error. What is the hold up?",4,pending_transfer
+"I draw out money from your ATM during holidays, and was charged insanely. I wouldn't have done it, if i had a little sense about the shocking charges.",6,wrong_exchange_rate_for_cash_withdrawal
+Someone stole my card!,3,lost_or_stolen_card
+What's going on? My card wont accept any transactions.,10,card_not_working
+I need to move money to another beneficiary. Why is it not working?,7,beneficiary_not_allowed
+My card won't let me withdraw money.,5,declined_cash_withdrawal
+I believe a wrong exchange rate was applied towards a cash transaction I made abroad.,6,wrong_exchange_rate_for_cash_withdrawal
+"I topped up my account and even though it was confirmed at first, the money isn't there anymore! why did this happen, and where did my money go?",8,top_up_reverted
+"If I will be traveling, is there a way to auto top-up my card on certain days?",14,automatic_top_up
+There is something wrong with my card. Tried to use it a few times today in different places and it just didn't work. The transactions I tried to make were really small so not sure what's going on,10,card_not_working
+Is it possible to tell if my top up has reverted?,8,top_up_reverted
+My withdrawals were going smooth until I got declined today. What is going on?,5,declined_cash_withdrawal
+I need to do a card activation.,0,activate_my_card
+Why is a money transfer not showing?,4,pending_transfer
+Why does it show that my transfer is still pending?,4,pending_transfer
+Isn't my top-up supposed to mean its complete?,11,pending_top_up
+My card still hasn't arrived after 2 weeks. Is it lost?,1,card_arrival
+If I am running low on credit can I auto top up?,14,automatic_top_up
+Can it automatically top up my account?,14,automatic_top_up
+Do you have an auto top-up option?,14,automatic_top_up
+"I couldn't transfer money to my bank, why not?",7,beneficiary_not_allowed
+You sent me a card and now I want to link it.,2,card_linking
+Why won't cash come out of the ATM?,5,declined_cash_withdrawal

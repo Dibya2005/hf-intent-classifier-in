@@ -1,0 +1,51 @@
+================================================================================
+PREPROCESSING NOTES: INTENT SUBSET CREATION (TASK 3)
+================================================================================
+
+1. SELECTED CLASSES
+Exactly 15 intent classes were selected from the dataset. To ensure compatibility 
+with the actual data distributions, the suggested categories were mapped to valid 
+labels present in the dataset's 'label_text' column:
+- activate_my_card
+- card_arrival
+- card_linking
+- lost_or_stolen_card
+- pending_transfer
+- declined_cash_withdrawal
+- wrong_exchange_rate_for_cash_withdrawal
+- beneficiary_not_allowed
+- top_up_reverted
+- supported_cards_and_currencies
+- card_not_working
+- pending_top_up
+- declined_transfer
+- reverted_card_payment
+- automatic_top_up
+
+2. NUMBER OF SAMPLES PER CLASS
+To prevent class imbalance issues during model training, the subset was perfectly 
+balanced. The script identified the selected class with the lowest sample count 
+and randomly downsampled the remaining 14 classes to match that exact number. 
+Consequently, every class possesses an identical number of examples.
+
+3. TRAIN, VALIDATION, AND TEST SIZES
+The balanced dataset was partitioned using stratified splitting, guaranteeing 
+that all 15 classes maintain equal representation across every subset:
+- Training Set: 70% 
+- Validation Set: 15% 
+- Testing Set: 15% 
+
+4. LABEL MAPPING
+Because the subset isolates 15 classes, a new continuous integer ID system (0 
+to 14) was established. A configuration file (`label_map.json`) was generated 
+to track these associations, saving both the integer-to-string (`id_to_label`) 
+and string-to-integer (`label_to_id`) relationships.
+
+5. WHY A SMALLER SUBSET WAS CREATED FIRST
+Attempting to build, debug, and optimize an NLP pipeline on 77 distinct classes 
+requires excessive computational overhead and time. By scaling down to a perfectly 
+balanced 15-class sandbox environment, the underlying architecture (tokenization, 
+feature extraction, training loops) can be verified rapidly. Once the pipeline 
+demonstrates stability, scaling to the full dataset becomes a trivial configuration 
+change.
+================================================================================

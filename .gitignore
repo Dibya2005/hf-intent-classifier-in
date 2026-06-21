@@ -1,0 +1,2 @@
+﻿venv/
+models/intent_bert_tiny_classifier/checkpoint-*/

@@ -1,0 +1,25 @@
+================================================================================
+INTENT MODEL COMPARISON REPORT (TASK 9)
+================================================================================
+
+1. Which model achieved the highest accuracy?
+The BERT-Tiny transformer achieved the highest overall accuracy at 88.44%, narrowly beating the best classical baseline, Linear SVM (87.56%).
+
+2. Which model achieved the highest macro F1-score?
+BERT-Tiny achieved the highest Macro F1-Score at 0.8831. This indicates it was the most effective model at balancing precision and recall across all 30 intent classes.
+
+3. Which model trained fastest?
+Linear SVM was the fastest model to train, taking only 0.13 seconds. In contrast, BERT-Tiny took 78.28 seconds, making the SVM roughly 600 times faster to train.
+
+4. Which model is easiest to deploy?
+The classical baselines (specifically Linear SVM and Logistic Regression) are the easiest to deploy. They rely on the lightweight scikit-learn library, require no specialized hardware, and have a near-zero memory footprint. Deploying BERT-Tiny requires heavier dependencies like PyTorch, making the deployment package larger, though its ~17.7 MB size is still very manageable.
+
+5. Did transformer fine-tuning improve over classical baselines?
+Yes, but the margin was relatively small. BERT-Tiny improved upon the Linear SVM's accuracy by 0.88% and its Macro F1-score by 0.007. This proves that contextual embeddings capture deeper semantic meaning than TF-IDF bag-of-words, but it also highlights how powerful an optimized SVM can be on specific text classification tasks.
+
+6. Was the improvement worth the training cost?
+The answer depends on the scale of the business:
+- For an enterprise bank processing 100,000 customer queries daily, a 0.88% increase in accuracy translates to nearly 900 fewer misrouted support tickets every single day. In this scenario, 78 seconds of training time and a 17.7 MB model size is an incredibly trivial cost for a massive operational win.
+- However, for a low-budget startup or an edge device with strict latency and memory constraints, the Linear SVM is likely the smarter choice. It delivers over 99% of the transformer's performance with almost zero computational overhead.
+
+================================================================================

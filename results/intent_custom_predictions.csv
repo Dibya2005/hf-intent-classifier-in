@@ -1,0 +1,21 @@
+text,predicted_label_id,predicted_label_name,confidence
+"I just got the envelope in the mail, how do I turn the plastic on?",28,pin_blocked,0.2406
+"It has been over two weeks, when is my replacement getting here?",8,top_up_reverted,0.1861
+Can you walk me through syncing this new card to my mobile app?,1,card_arrival,0.3199
+"My wallet was stolen on the subway, please block my account immediately!",3,lost_or_stolen_card,0.6036
+I see a 500 dollar charge from a store I have never been to.,17,cash_withdrawal_charge,0.4542
+I sent money to my sister an hour ago but it still hasn't cleared.,11,pending_top_up,0.4565
+Why was my attempt to wire funds to my landlord rejected?,22,declined_card_payment,0.2661
+I am trying to send funds but the app says this recipient is blocked.,19,compromised_card,0.2706
+My employer wired my salary yesterday but my balance is still totally empty.,17,cash_withdrawal_charge,0.3408
+The cash machine outside the bank just refused to give me my money.,5,declined_cash_withdrawal,0.3594
+I took out Yen in Tokyo and the conversion math looks completely wrong.,5,declined_cash_withdrawal,0.2478
+The ATM hit me with a 3 dollar surcharge for taking out a twenty.,5,declined_cash_withdrawal,0.3753
+Do you accept American Express or Discover for reloading my balance?,9,supported_cards_and_currencies,0.5682
+My account reload was cancelled and the money was sent back to my bank.,13,reverted_card_payment,0.5698
+How do I set up my account so it reloads automatically when it hits zero?,14,automatic_top_up,0.8357
+I added 50 bucks an hour ago but it is still showing as processing.,6,wrong_exchange_rate_for_cash_withdrawal,0.2167
+"Every time I swipe at the grocery store register, the machine beeps and gives an error.",18,change_pin,0.3392
+"My tap-to-pay is completely broken, I have to insert the chip everywhere.",28,pin_blocked,0.4224
+I was hit with a weird extra fee when buying lunch today.,17,cash_withdrawal_charge,0.2978
+I want to update my 4-digit code to something I will actually remember.,27,passcode_forgotten,0.7937

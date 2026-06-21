@@ -1,0 +1,259 @@
+model,text,true_label_id,true_label_name,predicted_label_id,predicted_label_name,confidence
+BERT-Tiny,Which forms of currency are accepted?,9,supported_cards_and_currencies,25,fiat_currency_support,0.5348
+BERT-Tiny,Do you accept other currencies besides US Dollars?,9,supported_cards_and_currencies,25,fiat_currency_support,0.5335
+BERT-Tiny,"I bought a product a week ago, but may need to return it.",29,request_refund,4,pending_transfer,0.1663
+BERT-Tiny,I just got an email in confirming my purchase with my card. I login to the mobile app on the card and found out there are several purchase were made without me aware of it. Evidently someone had stole my card information and made these fraudulent purchase. I need the transaction to be reverse and have my card suspended.,19,compromised_card,13,reverted_card_payment,0.4052
+BERT-Tiny,I have another card from the U.S. Will you be able to accept that one?,9,supported_cards_and_currencies,26,order_physical_card,0.4891
+BERT-Tiny,Can I freeze my card right now?,19,compromised_card,3,lost_or_stolen_card,0.3775
+BERT-Tiny,How can I pay for top-ups?,9,supported_cards_and_currencies,11,pending_top_up,0.3327
+BERT-Tiny,I withdraw money abroad but I didn't get the right amount.,6,wrong_exchange_rate_for_cash_withdrawal,17,cash_withdrawal_charge,0.3972
+BERT-Tiny,I am travelling and I tried to withdraw cash but didn't get what I was supposed to get.,6,wrong_exchange_rate_for_cash_withdrawal,5,declined_cash_withdrawal,0.7365
+BERT-Tiny,Has there been any activity on my card today?,3,lost_or_stolen_card,10,card_not_working,0.3953
+BERT-Tiny,I think someone stole my card because I can't find it.,3,lost_or_stolen_card,19,compromised_card,0.5223
+BERT-Tiny,What can I do to make my physical card work?,10,card_not_working,26,order_physical_card,0.5182
+BERT-Tiny,What is my money worth in other countries?,23,exchange_rate,21,country_support,0.755
+BERT-Tiny,I used my card to get cash then I was charged a fee that I shouldn't have been charged.,17,cash_withdrawal_charge,16,card_payment_fee_charged,0.5469
+BERT-Tiny,"How can I fix my card, it got declined twice.",12,declined_transfer,22,declined_card_payment,0.5826
+BERT-Tiny,Problem with my top up going through,11,pending_top_up,8,top_up_reverted,0.4247
+BERT-Tiny,What are the reasons that my mortgage payment won't go through? I'm getting an error and don't know how to correct to get this transfer to go through.,24,failed_transfer,7,beneficiary_not_allowed,0.383
+BERT-Tiny,I tryed to make a top-up with cryptocurrency but the payment was referted.,8,top_up_reverted,7,beneficiary_not_allowed,0.4687
+BERT-Tiny,The card has suffered a security breach.,19,compromised_card,13,reverted_card_payment,0.1983
+BERT-Tiny,I thought crypto top up with something you offer. This is not working. The money has been deducted from my account. Can you find out what's going on?,8,top_up_reverted,13,reverted_card_payment,0.2223
+BERT-Tiny,"If I want to topup by card, how do I do it?",9,supported_cards_and_currencies,14,automatic_top_up,0.2151
+BERT-Tiny,My top-up has not posted.,11,pending_top_up,8,top_up_reverted,0.5958
+BERT-Tiny,"Transfers can take up to one day to process before departing for the beneficiary accounts. Please confirm that you've entered your account details correctly. SEPA transfers can take up to two working days, while SWIFT transfers can take up to five working days.",4,pending_transfer,7,beneficiary_not_allowed,0.4971
+BERT-Tiny,What currencies are accepted for adding money?,9,supported_cards_and_currencies,25,fiat_currency_support,0.4288
+BERT-Tiny,"Could I reactivate my card please, I couldn't find it but it turns out it was in my jacket pocket.",2,card_linking,1,card_arrival,0.2674
+BERT-Tiny,how long should i expect to wait when i add money,11,pending_top_up,1,card_arrival,0.1292
+BERT-Tiny,"new customer and filling gas today, it's not working, the thing shows pending half an hour!",11,pending_top_up,4,pending_transfer,0.3782
+BERT-Tiny,The seller of the items I bought online the other day hasn't received the EU transfer yet. How long do these usually take?,4,pending_transfer,15,balance_not_updated_after_bank_transfer,0.298
+BERT-Tiny,Is my country supported,21,country_support,25,fiat_currency_support,0.2258
+BERT-Tiny,I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?,22,declined_card_payment,13,reverted_card_payment,0.5568
+BERT-Tiny,Why hasn't my money transfer shown up yet?,15,balance_not_updated_after_bank_transfer,4,pending_transfer,0.506
+BERT-Tiny,Can I use this all over the world?,21,country_support,14,automatic_top_up,0.323
+BERT-Tiny,I've tried numerous times to submit a transfer of funds. Why isn't it going through?,7,beneficiary_not_allowed,24,failed_transfer,0.577
+BERT-Tiny,I need help making this transfer. I keep getting an error. I'm trying to purchase a flat but i need my mortgage payment to go through first. Can you help?,24,failed_transfer,7,beneficiary_not_allowed,0.4548
+BERT-Tiny,"I tried to use my debit card, but the payment did not work.",13,reverted_card_payment,22,declined_card_payment,0.4475
+BERT-Tiny,My recent transfer didn't go through - why not?,12,declined_transfer,24,failed_transfer,0.5525
+BERT-Tiny,What happened to my top-up?,8,top_up_reverted,11,pending_top_up,0.4968
+BERT-Tiny,"please help me with this transfer, for some reason i can't transfer to a cryptocurency account",12,declined_transfer,7,beneficiary_not_allowed,0.7032
+BERT-Tiny,I have some transactions on my account I did not make. Can you cancel my card and prevent further use.,19,compromised_card,29,request_refund,0.7885
+BERT-Tiny,I'm interested in getting a card. How does one go about doing that?,26,order_physical_card,10,card_not_working,0.4453
+BERT-Tiny,Where is my credit card that was to be mailed?,1,card_arrival,26,order_physical_card,0.2897
+BERT-Tiny,My transfer to my account is missing.,15,balance_not_updated_after_bank_transfer,7,beneficiary_not_allowed,0.1659
+BERT-Tiny,I topped up but it didn't complete,11,pending_top_up,8,top_up_reverted,0.5927
+BERT-Tiny,How much does it cost in fees to use your card?,26,order_physical_card,16,card_payment_fee_charged,0.6637
+BERT-Tiny,how to get new card?,20,contactless_not_working,26,order_physical_card,0.405
+BERT-Tiny,I can't find the money I just added to my account.,11,pending_top_up,8,top_up_reverted,0.2347
+BERT-Tiny,I just bought an item and would like to stop payment can you tell me if the item has been sent yet?,29,request_refund,13,reverted_card_payment,0.62
+BERT-Tiny,My new pin needs to be set.,18,change_pin,28,pin_blocked,0.6256
+BERT-Tiny,i tried to do a transfer to an account but it didn't work,7,beneficiary_not_allowed,24,failed_transfer,0.4324
+BERT-Tiny,Which cards are accepted for topping up?,9,supported_cards_and_currencies,21,country_support,0.2684
+BERT-Tiny,"I've tried to send money to my friends and I keep getting rejected. Can you please tell me why, I don't understand.",24,failed_transfer,22,declined_card_payment,0.3521
+BERT-Tiny,Do I get a card to keep in my wallet?,26,order_physical_card,3,lost_or_stolen_card,0.5941
+Logistic_Regression,Is there an extra fee for using an ATM?,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Logistic_Regression,I keep trying to use my card to buy some things and you keep declining it. Why? I've tried multiple times to make it go through but it won't.,22,declined_card_payment,24,failed_transfer,N/A
+Logistic_Regression,How can I pay for top-ups?,9,supported_cards_and_currencies,14,automatic_top_up,N/A
+Logistic_Regression,my payment was rejected,22,declined_card_payment,13,reverted_card_payment,N/A
+Logistic_Regression,WHAT IS THE MAIN REASON OF THIS PROBLEM,10,card_not_working,20,contactless_not_working,N/A
+Logistic_Regression,"Hi,  Is there any problem with app? As i am facing some issues with the exchange of crypto currency. I am extremely interested in buying.",7,beneficiary_not_allowed,25,fiat_currency_support,N/A
+Logistic_Regression,I withdraw money abroad but I didn't get the right amount.,6,wrong_exchange_rate_for_cash_withdrawal,5,declined_cash_withdrawal,N/A
+Logistic_Regression,I am travelling and I tried to withdraw cash but didn't get what I was supposed to get.,6,wrong_exchange_rate_for_cash_withdrawal,5,declined_cash_withdrawal,N/A
+Logistic_Regression,Has there been any activity on my card today?,3,lost_or_stolen_card,19,compromised_card,N/A
+Logistic_Regression,I think someone stole my card because I can't find it.,3,lost_or_stolen_card,19,compromised_card,N/A
+Logistic_Regression,What can I do to make my physical card work?,10,card_not_working,26,order_physical_card,N/A
+Logistic_Regression,Can my PIN be changed in any cash machine?,18,change_pin,28,pin_blocked,N/A
+Logistic_Regression,What is my money worth in other countries?,23,exchange_rate,21,country_support,N/A
+Logistic_Regression,I used my card to get cash then I was charged a fee that I shouldn't have been charged.,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Logistic_Regression,Should my top-up be completed by now?,11,pending_top_up,8,top_up_reverted,N/A
+Logistic_Regression,How long will it take for my transferred money to show up?,15,balance_not_updated_after_bank_transfer,4,pending_transfer,N/A
+Logistic_Regression,My latest payment was declined! What happened! I was told everything had been resolved and was back to working order again.,22,declined_card_payment,13,reverted_card_payment,N/A
+Logistic_Regression,I tryed to make a top-up with cryptocurrency but the payment was referted.,8,top_up_reverted,13,reverted_card_payment,N/A
+Logistic_Regression,Why is there an extra charge for money that was withdrawn?,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Logistic_Regression,Is there a fee associated with using foreign exchange ATMs?,6,wrong_exchange_rate_for_cash_withdrawal,16,card_payment_fee_charged,N/A
+Logistic_Regression,The card has suffered a security breach.,19,compromised_card,1,card_arrival,N/A
+Logistic_Regression,"I have to transfer money over to my mother, and I have tried numerous times and all that keeps happening is error messages.",7,beneficiary_not_allowed,24,failed_transfer,N/A
+Logistic_Regression,How do I update the PIN on my account?,18,change_pin,28,pin_blocked,N/A
+Logistic_Regression,"If I want to topup by card, how do I do it?",9,supported_cards_and_currencies,2,card_linking,N/A
+Logistic_Regression,Why was there an extra charge with the withdrawal of my money?,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Logistic_Regression,I tried to use my card today in the restaurant but it didn't work and just got declined. What's wrong?,10,card_not_working,22,declined_card_payment,N/A
+Logistic_Regression,I made a card payment and a fee is showing up?,16,card_payment_fee_charged,13,reverted_card_payment,N/A
+Logistic_Regression,I couldn't pay with my card,22,declined_card_payment,10,card_not_working,N/A
+Logistic_Regression,"Transfers can take up to one day to process before departing for the beneficiary accounts. Please confirm that you've entered your account details correctly. SEPA transfers can take up to two working days, while SWIFT transfers can take up to five working days.",4,pending_transfer,15,balance_not_updated_after_bank_transfer,N/A
+Logistic_Regression,Why did I get blocked?,28,pin_blocked,17,cash_withdrawal_charge,N/A
+Logistic_Regression,how long should i expect to wait when i add money,11,pending_top_up,4,pending_transfer,N/A
+Logistic_Regression,When will the transaction post to my account?,4,pending_transfer,15,balance_not_updated_after_bank_transfer,N/A
+Logistic_Regression,"When I withdrew my money, why was there an extra charge?",17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Logistic_Regression,My withdrawal was cancelled.,5,declined_cash_withdrawal,13,reverted_card_payment,N/A
+Logistic_Regression,I have been trying to make a transfer and it won't go through. I have checked all the receipts and its all correct but still won't let me do it.,12,declined_transfer,24,failed_transfer,N/A
+Logistic_Regression,Is my country supported,21,country_support,4,pending_transfer,N/A
+Logistic_Regression,Why hasn't my money transfer shown up yet?,15,balance_not_updated_after_bank_transfer,4,pending_transfer,N/A
+Logistic_Regression,"Someone stole my wallet earlier today, not sure exactly when, probably on Piccadilly circus. Can you check if there were any attempts to use the card and obviously block it?",3,lost_or_stolen_card,19,compromised_card,N/A
+Logistic_Regression,Do EU transfers happen quickly? I purchased something a few days ago and the seller hasn't received my money yet.,4,pending_transfer,15,balance_not_updated_after_bank_transfer,N/A
+Logistic_Regression,Can I use this all over the world?,21,country_support,9,supported_cards_and_currencies,N/A
+Logistic_Regression,I am not able to make a purchase because there is an issue with my card,13,reverted_card_payment,16,card_payment_fee_charged,N/A
+Logistic_Regression,I've tried numerous times to submit a transfer of funds. Why isn't it going through?,7,beneficiary_not_allowed,24,failed_transfer,N/A
+Logistic_Regression,My ATM card isn't working for a withdrawl,5,declined_cash_withdrawal,10,card_not_working,N/A
+Logistic_Regression,"I tried to use my debit card, but the payment did not work.",13,reverted_card_payment,22,declined_card_payment,N/A
+Logistic_Regression,My recent transfer didn't go through - why not?,12,declined_transfer,24,failed_transfer,N/A
+Logistic_Regression,"I froze my account, but how do I order a replacement card?",19,compromised_card,26,order_physical_card,N/A
+Logistic_Regression,What happened to my top-up?,8,top_up_reverted,11,pending_top_up,N/A
+Logistic_Regression,How do I get refunded?,29,request_refund,26,order_physical_card,N/A
+Logistic_Regression,"OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?",11,pending_top_up,8,top_up_reverted,N/A
+Logistic_Regression,Why am I being charged a hidden fee?,16,card_payment_fee_charged,17,cash_withdrawal_charge,N/A
+Logistic_Regression,What countries can I travel to and have access to their currencies?,25,fiat_currency_support,21,country_support,N/A
+Logistic_Regression,"I have a question about ATM transactions. Can I take money out of an ATM when I'm traveling abroad? And, can I get the money in my home currancy?",6,wrong_exchange_rate_for_cash_withdrawal,5,declined_cash_withdrawal,N/A
+Logistic_Regression,"please help me with this transfer, for some reason i can't transfer to a cryptocurency account",12,declined_transfer,7,beneficiary_not_allowed,N/A
+Logistic_Regression,Why do my transfers keep failing?,24,failed_transfer,12,declined_transfer,N/A
+Logistic_Regression,I'm unhappy with the exchange rate your cash transactions.,6,wrong_exchange_rate_for_cash_withdrawal,23,exchange_rate,N/A
+Logistic_Regression,My card was declined at a restaurant today and I don't know what the problem is.,10,card_not_working,22,declined_card_payment,N/A
+Logistic_Regression,I'm interested in getting a card. How does one go about doing that?,26,order_physical_card,21,country_support,N/A
+Logistic_Regression,My transfer to my account is missing.,15,balance_not_updated_after_bank_transfer,7,beneficiary_not_allowed,N/A
+Logistic_Regression,A shop I go to didn't let me pay.,22,declined_card_payment,7,beneficiary_not_allowed,N/A
+Logistic_Regression,I topped up but it didn't complete,11,pending_top_up,8,top_up_reverted,N/A
+Logistic_Regression,"If I top up by card, what options do I have re: currency and card type?",9,supported_cards_and_currencies,8,top_up_reverted,N/A
+Logistic_Regression,How much does it cost in fees to use your card?,26,order_physical_card,21,country_support,N/A
+Logistic_Regression,"It's been over a month and i still haven't received my goods! I ordered a pencil for crying out loud, it's not that hard to deliver that! I'm done with these people, give me a refund immediately! I'll search for my Japanese exclusive pencil elsewhere!",29,request_refund,1,card_arrival,N/A
+Logistic_Regression,how to get new card?,20,contactless_not_working,26,order_physical_card,N/A
+Logistic_Regression,I can't find the money I just added to my account.,11,pending_top_up,15,balance_not_updated_after_bank_transfer,N/A
+Logistic_Regression,How do I change currencies to euros?,25,fiat_currency_support,18,change_pin,N/A
+Logistic_Regression,Can I have a tangible form of my virtual card.,26,order_physical_card,3,lost_or_stolen_card,N/A
+Logistic_Regression,Do I get a card to keep in my wallet?,26,order_physical_card,21,country_support,N/A
+Linear_SVM,Do you accept other currencies besides US Dollars?,9,supported_cards_and_currencies,25,fiat_currency_support,N/A
+Linear_SVM,Is there an extra fee for using an ATM?,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Linear_SVM,"I want to buy cryptocurrency, but your app doesn't let me. Why?",7,beneficiary_not_allowed,24,failed_transfer,N/A
+Linear_SVM,Can I freeze my card right now?,19,compromised_card,3,lost_or_stolen_card,N/A
+Linear_SVM,How can I pay for top-ups?,9,supported_cards_and_currencies,14,automatic_top_up,N/A
+Linear_SVM,my payment was rejected,22,declined_card_payment,13,reverted_card_payment,N/A
+Linear_SVM,WHAT IS THE MAIN REASON OF THIS PROBLEM,10,card_not_working,20,contactless_not_working,N/A
+Linear_SVM,"Hi,  Is there any problem with app? As i am facing some issues with the exchange of crypto currency. I am extremely interested in buying.",7,beneficiary_not_allowed,25,fiat_currency_support,N/A
+Linear_SVM,I am travelling and I tried to withdraw cash but didn't get what I was supposed to get.,6,wrong_exchange_rate_for_cash_withdrawal,5,declined_cash_withdrawal,N/A
+Linear_SVM,Has there been any activity on my card today?,3,lost_or_stolen_card,19,compromised_card,N/A
+Linear_SVM,I think someone stole my card because I can't find it.,3,lost_or_stolen_card,19,compromised_card,N/A
+Linear_SVM,What can I do to make my physical card work?,10,card_not_working,26,order_physical_card,N/A
+Linear_SVM,What is my money worth in other countries?,23,exchange_rate,21,country_support,N/A
+Linear_SVM,I used my card to get cash then I was charged a fee that I shouldn't have been charged.,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Linear_SVM,How long will it take for my transferred money to show up?,15,balance_not_updated_after_bank_transfer,4,pending_transfer,N/A
+Linear_SVM,My latest payment was declined! What happened! I was told everything had been resolved and was back to working order again.,22,declined_card_payment,13,reverted_card_payment,N/A
+Linear_SVM,Problem with my top up going through,11,pending_top_up,8,top_up_reverted,N/A
+Linear_SVM,I tryed to make a top-up with cryptocurrency but the payment was referted.,8,top_up_reverted,13,reverted_card_payment,N/A
+Linear_SVM,Why is there an extra charge for money that was withdrawn?,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Linear_SVM,Is there a fee associated with using foreign exchange ATMs?,6,wrong_exchange_rate_for_cash_withdrawal,16,card_payment_fee_charged,N/A
+Linear_SVM,The card has suffered a security breach.,19,compromised_card,1,card_arrival,N/A
+Linear_SVM,"I have to transfer money over to my mother, and I have tried numerous times and all that keeps happening is error messages.",7,beneficiary_not_allowed,24,failed_transfer,N/A
+Linear_SVM,How do I update the PIN on my account?,18,change_pin,28,pin_blocked,N/A
+Linear_SVM,"If I want to topup by card, how do I do it?",9,supported_cards_and_currencies,2,card_linking,N/A
+Linear_SVM,Why was there an extra charge with the withdrawal of my money?,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Linear_SVM,I tried to use my card today in the restaurant but it didn't work and just got declined. What's wrong?,10,card_not_working,22,declined_card_payment,N/A
+Linear_SVM,I made a card payment and a fee is showing up?,16,card_payment_fee_charged,13,reverted_card_payment,N/A
+Linear_SVM,"Transfers can take up to one day to process before departing for the beneficiary accounts. Please confirm that you've entered your account details correctly. SEPA transfers can take up to two working days, while SWIFT transfers can take up to five working days.",4,pending_transfer,15,balance_not_updated_after_bank_transfer,N/A
+Linear_SVM,help me with my transfer,24,failed_transfer,12,declined_transfer,N/A
+Linear_SVM,how long should i expect to wait when i add money,11,pending_top_up,9,supported_cards_and_currencies,N/A
+Linear_SVM,My withdrawal was cancelled.,5,declined_cash_withdrawal,13,reverted_card_payment,N/A
+Linear_SVM,Is my country supported,21,country_support,25,fiat_currency_support,N/A
+Linear_SVM,can I use it in any country?,21,country_support,2,card_linking,N/A
+Linear_SVM,How long will it be to get this new card?,1,card_arrival,11,pending_top_up,N/A
+Linear_SVM,Why hasn't my money transfer shown up yet?,15,balance_not_updated_after_bank_transfer,1,card_arrival,N/A
+Linear_SVM,"Someone stole my wallet earlier today, not sure exactly when, probably on Piccadilly circus. Can you check if there were any attempts to use the card and obviously block it?",3,lost_or_stolen_card,19,compromised_card,N/A
+Linear_SVM,I am not able to make a purchase because there is an issue with my card,13,reverted_card_payment,16,card_payment_fee_charged,N/A
+Linear_SVM,I've tried numerous times to submit a transfer of funds. Why isn't it going through?,7,beneficiary_not_allowed,24,failed_transfer,N/A
+Linear_SVM,My ATM card isn't working for a withdrawl,5,declined_cash_withdrawal,10,card_not_working,N/A
+Linear_SVM,"I tried to use my debit card, but the payment did not work.",13,reverted_card_payment,22,declined_card_payment,N/A
+Linear_SVM,My recent transfer didn't go through - why not?,12,declined_transfer,24,failed_transfer,N/A
+Linear_SVM,What happened to my top-up?,8,top_up_reverted,11,pending_top_up,N/A
+Linear_SVM,"OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?",11,pending_top_up,15,balance_not_updated_after_bank_transfer,N/A
+Linear_SVM,What countries can I travel to and have access to their currencies?,25,fiat_currency_support,21,country_support,N/A
+Linear_SVM,"please help me with this transfer, for some reason i can't transfer to a cryptocurency account",12,declined_transfer,24,failed_transfer,N/A
+Linear_SVM,Why do my transfers keep failing?,24,failed_transfer,12,declined_transfer,N/A
+Linear_SVM,I'm unhappy with the exchange rate your cash transactions.,6,wrong_exchange_rate_for_cash_withdrawal,23,exchange_rate,N/A
+Linear_SVM,I'm interested in getting a card. How does one go about doing that?,26,order_physical_card,21,country_support,N/A
+Linear_SVM,Where is my credit card that was to be mailed?,1,card_arrival,19,compromised_card,N/A
+Linear_SVM,My transfer to my account is missing.,15,balance_not_updated_after_bank_transfer,3,lost_or_stolen_card,N/A
+Linear_SVM,How much does it cost in fees to use your card?,26,order_physical_card,23,exchange_rate,N/A
+Linear_SVM,"It's been over a month and i still haven't received my goods! I ordered a pencil for crying out loud, it's not that hard to deliver that! I'm done with these people, give me a refund immediately! I'll search for my Japanese exclusive pencil elsewhere!",29,request_refund,1,card_arrival,N/A
+Linear_SVM,how to get new card?,20,contactless_not_working,26,order_physical_card,N/A
+Linear_SVM,I can't find the money I just added to my account.,11,pending_top_up,8,top_up_reverted,N/A
+Linear_SVM,Why was my transfer request decline?,12,declined_transfer,24,failed_transfer,N/A
+Linear_SVM,How do I change currencies to euros?,25,fiat_currency_support,18,change_pin,N/A
+Random_Forest,Which forms of currency are accepted?,9,supported_cards_and_currencies,25,fiat_currency_support,N/A
+Random_Forest,Is there an extra fee for using an ATM?,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Random_Forest,"I have made 5 attempts to make a very standard survey, yet I can't get it to work. What is the problem? Is there an issue related to your system?",24,failed_transfer,15,balance_not_updated_after_bank_transfer,N/A
+Random_Forest,Can I freeze my card right now?,19,compromised_card,3,lost_or_stolen_card,N/A
+Random_Forest,The new card that was just sent to me was declined multiple times yesterday when I tried to use it at a restaurant to pay for my dinner.  I am really disappointed  and embarrassed that my card was denied when I tried to use it to pay for my friend's birthday dinner.,22,declined_card_payment,5,declined_cash_withdrawal,N/A
+Random_Forest,How can I pay for top-ups?,9,supported_cards_and_currencies,14,automatic_top_up,N/A
+Random_Forest,my payment was rejected,22,declined_card_payment,13,reverted_card_payment,N/A
+Random_Forest,I tried activation my card and it didn't employment,0,activate_my_card,22,declined_card_payment,N/A
+Random_Forest,WHAT IS THE MAIN REASON OF THIS PROBLEM,10,card_not_working,29,request_refund,N/A
+Random_Forest,"Hi,  Is there any problem with app? As i am facing some issues with the exchange of crypto currency. I am extremely interested in buying.",7,beneficiary_not_allowed,6,wrong_exchange_rate_for_cash_withdrawal,N/A
+Random_Forest,I withdraw money abroad but I didn't get the right amount.,6,wrong_exchange_rate_for_cash_withdrawal,5,declined_cash_withdrawal,N/A
+Random_Forest,I am travelling and I tried to withdraw cash but didn't get what I was supposed to get.,6,wrong_exchange_rate_for_cash_withdrawal,5,declined_cash_withdrawal,N/A
+Random_Forest,Has there been any activity on my card today?,3,lost_or_stolen_card,19,compromised_card,N/A
+Random_Forest,Is it possible to tell if my top up has reverted?,8,top_up_reverted,11,pending_top_up,N/A
+Random_Forest,I think someone stole my card because I can't find it.,3,lost_or_stolen_card,19,compromised_card,N/A
+Random_Forest,What can I do to make my physical card work?,10,card_not_working,26,order_physical_card,N/A
+Random_Forest,What is my money worth in other countries?,23,exchange_rate,21,country_support,N/A
+Random_Forest,I used my card to get cash then I was charged a fee that I shouldn't have been charged.,17,cash_withdrawal_charge,16,card_payment_fee_charged,N/A
+Random_Forest,Should my top-up be completed by now?,11,pending_top_up,8,top_up_reverted,N/A
+Random_Forest,"How can I fix my card, it got declined twice.",12,declined_transfer,22,declined_card_payment,N/A
+Random_Forest,How long will it take for my transferred money to show up?,15,balance_not_updated_after_bank_transfer,11,pending_top_up,N/A
+Random_Forest,Problem with my top up going through,11,pending_top_up,8,top_up_reverted,N/A
+Random_Forest,"I traded some of my money from my native country into an ATM to exchange for foreign currency, and the money I received was a different equating amount!",6,wrong_exchange_rate_for_cash_withdrawal,5,declined_cash_withdrawal,N/A
+Random_Forest,Does the package with my card have tracking?,1,card_arrival,10,card_not_working,N/A
+Random_Forest,Is there a fee associated with using foreign exchange ATMs?,6,wrong_exchange_rate_for_cash_withdrawal,16,card_payment_fee_charged,N/A
+Random_Forest,There's a possibility that my card was compromised.,19,compromised_card,22,declined_card_payment,N/A
+Random_Forest,The card has suffered a security breach.,19,compromised_card,10,card_not_working,N/A
+Random_Forest,"I have to transfer money over to my mother, and I have tried numerous times and all that keeps happening is error messages.",7,beneficiary_not_allowed,24,failed_transfer,N/A
+Random_Forest,How do I update the PIN on my account?,18,change_pin,28,pin_blocked,N/A
+Random_Forest,"If I want to topup by card, how do I do it?",9,supported_cards_and_currencies,26,order_physical_card,N/A
+Random_Forest,I tried to use my card today in the restaurant but it didn't work and just got declined. What's wrong?,10,card_not_working,22,declined_card_payment,N/A
+Random_Forest,I made a card payment and a fee is showing up?,16,card_payment_fee_charged,13,reverted_card_payment,N/A
+Random_Forest,My top-up has not posted.,11,pending_top_up,8,top_up_reverted,N/A
+Random_Forest,I  do not see a top-up processed.,11,pending_top_up,14,automatic_top_up,N/A
+Random_Forest,I couldn't pay with my card,22,declined_card_payment,10,card_not_working,N/A
+Random_Forest,"Transfers can take up to one day to process before departing for the beneficiary accounts. Please confirm that you've entered your account details correctly. SEPA transfers can take up to two working days, while SWIFT transfers can take up to five working days.",4,pending_transfer,7,beneficiary_not_allowed,N/A
+Random_Forest,Can I use app to freeze account and dispute fraud?,19,compromised_card,9,supported_cards_and_currencies,N/A
+Random_Forest,Why did I get blocked?,28,pin_blocked,24,failed_transfer,N/A
+Random_Forest,how long should i expect to wait when i add money,11,pending_top_up,14,automatic_top_up,N/A
+Random_Forest,"new customer and filling gas today, it's not working, the thing shows pending half an hour!",11,pending_top_up,4,pending_transfer,N/A
+Random_Forest,When will the transaction post to my account?,4,pending_transfer,19,compromised_card,N/A
+Random_Forest,I can't see the transfer that I put in.,15,balance_not_updated_after_bank_transfer,4,pending_transfer,N/A
+Random_Forest,My withdrawal was cancelled.,5,declined_cash_withdrawal,29,request_refund,N/A
+Random_Forest,I have been trying to make a transfer and it won't go through. I have checked all the receipts and its all correct but still won't let me do it.,12,declined_transfer,24,failed_transfer,N/A
+Random_Forest,Is my country supported,21,country_support,29,request_refund,N/A
+Random_Forest,I know I have enough funds in my account but my card payment hasn't worked for some reason. What do I do?,22,declined_card_payment,13,reverted_card_payment,N/A
+Random_Forest,Why hasn't my money transfer shown up yet?,15,balance_not_updated_after_bank_transfer,4,pending_transfer,N/A
+Random_Forest,"Someone stole my wallet earlier today, not sure exactly when, probably on Piccadilly circus. Can you check if there were any attempts to use the card and obviously block it?",3,lost_or_stolen_card,19,compromised_card,N/A
+Random_Forest,Do EU transfers happen quickly? I purchased something a few days ago and the seller hasn't received my money yet.,4,pending_transfer,29,request_refund,N/A
+Random_Forest,I need to do a card activation.,0,activate_my_card,26,order_physical_card,N/A
+Random_Forest,"Someone stole my card. I need to report it stolen. I made a police report already, but how do I report it with you?",3,lost_or_stolen_card,19,compromised_card,N/A
+Random_Forest,Can I use this all over the world?,21,country_support,29,request_refund,N/A
+Random_Forest,I am not able to make a purchase because there is an issue with my card,13,reverted_card_payment,16,card_payment_fee_charged,N/A
+Random_Forest,I've tried numerous times to submit a transfer of funds. Why isn't it going through?,7,beneficiary_not_allowed,24,failed_transfer,N/A
+Random_Forest,Can I withdraw money in my hometown currency while on holiday without any additional fees?,6,wrong_exchange_rate_for_cash_withdrawal,16,card_payment_fee_charged,N/A
+Random_Forest,My ATM card isn't working for a withdrawl,5,declined_cash_withdrawal,10,card_not_working,N/A
+Random_Forest,"I tried to use my debit card, but the payment did not work.",13,reverted_card_payment,22,declined_card_payment,N/A
+Random_Forest,My recent transfer didn't go through - why not?,12,declined_transfer,24,failed_transfer,N/A
+Random_Forest,"I froze my account, but how do I order a replacement card?",19,compromised_card,26,order_physical_card,N/A
+Random_Forest,What happened to my top-up?,8,top_up_reverted,11,pending_top_up,N/A
+Random_Forest,How do I get refunded?,29,request_refund,26,order_physical_card,N/A
+Random_Forest,"OMG!  I'm trying to load my card and it wont top up!  I desperately need the money either on my card or in my bank, where is it?",11,pending_top_up,8,top_up_reverted,N/A
+Random_Forest,What countries can I travel to and have access to their currencies?,25,fiat_currency_support,21,country_support,N/A
+Random_Forest,I have cancelled payments to this card.,13,reverted_card_payment,26,order_physical_card,N/A
+Random_Forest,"I have a question about ATM transactions. Can I take money out of an ATM when I'm traveling abroad? And, can I get the money in my home currancy?",6,wrong_exchange_rate_for_cash_withdrawal,5,declined_cash_withdrawal,N/A
+Random_Forest,"please help me with this transfer, for some reason i can't transfer to a cryptocurency account",12,declined_transfer,24,failed_transfer,N/A
+Random_Forest,Why do my transfers keep failing?,24,failed_transfer,12,declined_transfer,N/A
+Random_Forest,I'm unhappy with the exchange rate your cash transactions.,6,wrong_exchange_rate_for_cash_withdrawal,23,exchange_rate,N/A
+Random_Forest,Card activation steps,0,activate_my_card,26,order_physical_card,N/A
+Random_Forest,I'm interested in getting a card. How does one go about doing that?,26,order_physical_card,21,country_support,N/A
+Random_Forest,Where is my credit card that was to be mailed?,1,card_arrival,3,lost_or_stolen_card,N/A
+Random_Forest,My transfer to my account is missing.,15,balance_not_updated_after_bank_transfer,7,beneficiary_not_allowed,N/A
+Random_Forest,A shop I go to didn't let me pay.,22,declined_card_payment,29,request_refund,N/A
+Random_Forest,How much does it cost in fees to use your card?,26,order_physical_card,21,country_support,N/A
+Random_Forest,how to get new card?,20,contactless_not_working,26,order_physical_card,N/A
+Random_Forest,I can't find the money I just added to my account.,11,pending_top_up,15,balance_not_updated_after_bank_transfer,N/A
+Random_Forest,Which cards are accepted for topping up?,9,supported_cards_and_currencies,26,order_physical_card,N/A
+Random_Forest,How do I add a new card?,2,card_linking,26,order_physical_card,N/A
+Random_Forest,Can I have a tangible form of my virtual card.,26,order_physical_card,10,card_not_working,N/A
+Random_Forest,What is the fee on my card payment?,16,card_payment_fee_charged,13,reverted_card_payment,N/A
+Random_Forest,"For a week now, I have tried to use my card and it is still not working.",10,card_not_working,1,card_arrival,N/A
+Random_Forest,Do I get a card to keep in my wallet?,26,order_physical_card,21,country_support,N/A

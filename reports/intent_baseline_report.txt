@@ -1,0 +1,43 @@
+================================================================================
+BASELINE MODELS REPORT: INTENT CLASSIFICATION (TASK 5)
+================================================================================
+
+1. WHICH BASELINE PERFORMED BEST
+Linear SVM was the clear winner, achieving an Accuracy of 87.56% and a Macro F1 
+score of 0.8761. It outperformed Logistic Regression (~84.8%) and comfortably 
+beat Random Forest (~81.7%). This is typical for NLP tasks, as Linear SVMs are 
+mathematically well-suited for drawing hyperplanes through the sparse, 
+high-dimensional feature spaces created by TF-IDF vectorization.
+
+2. WHICH CLASSES WERE EASIEST
+Classes with highly unique, distinct vocabulary were completely solved by the 
+baselines. For example, `activate_my_card` and `passcode_forgotten` achieved a 
+perfect 1.00 F1-score across both Linear SVM and Logistic Regression. Intents 
+like `automatic_top_up` and `card_linking` also saw near-perfect scores, 
+indicating users use very consistent and specific keywords when asking about them.
+
+3. WHICH CLASSES WERE MOST CONFUSED
+The models struggled most with intents that share overlapping banking terminology. 
+For instance, `wrong_exchange_rate_for_cash_withdrawal` had a drastic drop to a 
+0.67 F1-score in the Random Forest model, often getting confused with 
+`cash_withdrawal_charge` or `exchange_rate`. Similarly, `declined_transfer` and 
+`failed_transfer` caused confusion across all models because bag-of-words 
+approaches (like TF-IDF) cannot easily differentiate the contextual difference 
+between "declined" and "failed" when the rest of the sentence is identical.
+
+4. WHETHER ACCURACY AND MACRO F1 TELL THE SAME STORY
+Yes, they tell the exact same story. For example, in the Linear SVM results, 
+Accuracy is 0.8756 and Macro F1 is 0.8761. These metrics are nearly identical 
+because we deliberately downsampled and perfectly balanced our dataset in Task 3. 
+Since every single class in the test set has exactly 15 support examples, global 
+Accuracy and the unweighted average of per-class F1 scores (Macro F1) will naturally align.
+
+5. WHY BASELINES ARE IMPORTANT BEFORE TRANSFORMER FINE-TUNING
+Classical baselines are crucial because they establish a "performance floor" and 
+prove the dataset is fundamentally learnable. They take less than 2 seconds to 
+train on a standard CPU, allowing us to quickly debug our pipeline, balance our 
+data, and spot confusing classes. Most importantly, it sets a target: if our 
+upcoming, computationally expensive BERT model cannot comfortably beat the 
+87.56% accuracy set by the simple Linear SVM, we will immediately know there is 
+a bug in our deep learning setup.
+================================================================================

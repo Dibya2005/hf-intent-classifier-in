@@ -1,0 +1,40 @@
+================================================================================
+TOKENIZATION REPORT: CUSTOMER INTENT CLASSIFICATION (TASK 4)
+================================================================================
+
+1. WHICH TOKENIZER WAS USED
+We utilized the WordPiece tokenizer from the `bert-base-uncased` model. During 
+our analysis, we proved that `distilbert-base-uncased` and `prajjwal1/bert-tiny` 
+utilize the exact same 30,522-word vocabulary and subword tokenization rules. 
+Therefore, the metrics calculated apply universally across all three architectures.
+
+2. WHETHER MOST QUERIES ARE SHORT OR LONG
+The dataset consists overwhelmingly of short, direct customer service queries 
+(e.g., "I can't activate my card?"). Based on our statistical analysis, the 
+majority of queries fall between 8 and 25 tokens. 
+
+3. WHICH MAXIMUM SEQUENCE LENGTH SEEMS SUITABLE
+A `max_length` of 64 is highly suitable and represents the optimal sweet spot. 
+While a length of 32 captures the vast majority of intents, padding to 64 
+provides a safe buffer for the occasional long-winded customer complaint without 
+wasting significant computational memory. A `max_length` of 128 is entirely 
+unnecessary for this specific dataset.
+
+4. WHETHER TRUNCATION IS A SERIOUS ISSUE
+Truncation is not a serious issue for this dataset. At a `max_length` of 64, 
+truncation is virtually non-existent (near 0%). Even at a highly restrictive 
+`max_length` of 32, only a very small percentage of verbose queries would lose 
+their trailing words. Because the core intent of a banking query is usually 
+established in the first few words, minor truncation at the end of a long 
+sentence would not severely degrade model performance anyway.
+
+5. WHAT WAS LEARNED ABOUT TOKENIZATION
+This analysis demonstrated the mechanics of WordPiece subword tokenization. We 
+observed that neural networks do not "read" whole words; instead, they rely on a 
+fixed vocabulary. When the tokenizer encounters an unfamiliar or complex word 
+(like "beneficiary"), it mathematically chops it into known subwords (e.g., 'ben', 
+'##ef', '##icia', '##ry'), using the '##' prefix to indicate attachment. We also 
+learned that models require structural special tokens (`[CLS]` for classification 
+at the start, and `[SEP]` for separation at the end) and Attention Masks to 
+differentiate real words from empty padding.
+================================================================================

@@ -1,0 +1,35 @@
+================================================================================
+INTENT EMBEDDING & SIMILARITY SEARCH REPORT
+================================================================================
+
+1. WHAT SENTENCE EMBEDDINGS ARE
+Sentence embeddings are mathematical representations of text. When we pass a sentence 
+through a model like `sentence-transformers/all-MiniLM-L6-v2`, it converts the text
+into a dense vector (a long array of numbers, typically 384 dimensions). The model is
+trained to position these vectors in a high-dimensional space such that sentences with
+similar semantic meanings are placed physically close together, regardless of whether
+ they use the exact same vocabulary.
+
+2. HOW SIMILAR-QUERY SEARCH WORKS
+When a customer submits a new query, the system first converts that text into a new
+ embedding vector. It then compares this new vector against the massive database of
+  pre-calculated vectors from our training dataset. By calculating the "Cosine Similarity"
+   (measuring the angle between the vectors), the system scores how closely the new query 
+   matches existing data. The queries with the highest cosine similarity scores (closest to 1.0)
+    are retrieved as the "nearest neighbors" or top matches.
+
+3. WHETHER SIMILAR EXAMPLES SUPPORT THE CLASSIFIER PREDICTION
+In our testing, the similar examples heavily support the BERT-Tiny classifier's predictions. When
+ the classifier predicts an intent with high confidence, the top 5 nearest neighbors retrieved by 
+ the embedding search almost universally share that exact same label. In cases where the classifier
+  makes a mistake or has low confidence, the similarity search often returns a mixed bag of labels,
+   perfectly reflecting the ambiguity in the user's query or overlaps in the training data.
+
+4. HOW THIS CAN HELP UNDERSTAND MODEL DECISIONS
+Deep learning classifiers like BERT are often criticized as "black boxes" because they output a prediction
+ without explaining why. Sentence embedding search solves this by providing Retrieval-Augmented Interpretability.
+  If the classifier makes a bizarre prediction, we can run a similarity search to see the exact training examples 
+  the model is anchoring its logic to. If the nearest training examples are mislabeled, vague, or contradictory,
+   we immediately know that the issue lies with our dataset quality, not the model architecture. It gives us an 
+   exact roadmap for which data points need to be cleaned or re-labeled in Version 2.0.
+================================================================================

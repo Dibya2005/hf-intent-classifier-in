@@ -1,0 +1,26 @@
+test_query,classifier_prediction,classifier_confidence,search_rank,similar_training_text,similar_training_label,similarity_score
+My card was stolen on the bus!,lost_or_stolen_card,0.6364,1,My card was stolen,lost_or_stolen_card,0.8074
+My card was stolen on the bus!,lost_or_stolen_card,0.6364,2,My card was stolen last night.,lost_or_stolen_card,0.7979
+My card was stolen on the bus!,lost_or_stolen_card,0.6364,3,I think my card is stolen!,lost_or_stolen_card,0.785
+My card was stolen on the bus!,lost_or_stolen_card,0.6364,4,I think that my card has been stolen!,lost_or_stolen_card,0.7789
+My card was stolen on the bus!,lost_or_stolen_card,0.6364,5,I think my card was stolen.,lost_or_stolen_card,0.7787
+Why did I get charged an extra 3 dollars at the ATM?,cash_withdrawal_charge,0.6287,1,I used an ATM and wanted to know why I was charged an extra fee.,cash_withdrawal_charge,0.8589
+Why did I get charged an extra 3 dollars at the ATM?,cash_withdrawal_charge,0.6287,2,I made a transaction at an atm and was charged extra for it.,cash_withdrawal_charge,0.7856
+Why did I get charged an extra 3 dollars at the ATM?,cash_withdrawal_charge,0.6287,3,Make me understand why I am charged an extra fee when I use the ATM.,cash_withdrawal_charge,0.778
+Why did I get charged an extra 3 dollars at the ATM?,cash_withdrawal_charge,0.6287,4,Why was I charged for a cash withdrawal at the ATM?,cash_withdrawal_charge,0.7765
+Why did I get charged an extra 3 dollars at the ATM?,cash_withdrawal_charge,0.6287,5,I withdrew  money from the ATM and was overcharged.  It said nothing about an extra fee.,wrong_exchange_rate_for_cash_withdrawal,0.7607
+I want to send money to my landlord in Spain.,fiat_currency_support,0.235,1,I want to add money automatically when I travel.,automatic_top_up,0.5005
+I want to send money to my landlord in Spain.,fiat_currency_support,0.235,2,"While on vacation in Spain I think someone saw my PIN and I now need to change it, can I do this at an ATM in Spain?",change_pin,0.4752
+I want to send money to my landlord in Spain.,fiat_currency_support,0.235,3,Can you send me a new card and block my current one. I'm in Spain and my wallet was stolen.,lost_or_stolen_card,0.4558
+I want to send money to my landlord in Spain.,fiat_currency_support,0.235,4,How can I find a way to transfer money without it being rejected?,declined_transfer,0.4379
+I want to send money to my landlord in Spain.,fiat_currency_support,0.235,5,how can i get it to add money automatically while travelling,automatic_top_up,0.4321
+Can I use my American Express card?,supported_cards_and_currencies,0.6254,1,Can I use my American Express to add money to my account?,supported_cards_and_currencies,0.7703
+Can I use my American Express card?,supported_cards_and_currencies,0.6254,2,Is American Express accepted?,supported_cards_and_currencies,0.7431
+Can I use my American Express card?,supported_cards_and_currencies,0.6254,3,Am I able to add money into my account using my American Express?,supported_cards_and_currencies,0.7324
+Can I use my American Express card?,supported_cards_and_currencies,0.6254,4,I only have a card from the US is that okay?,supported_cards_and_currencies,0.7276
+Can I use my American Express card?,supported_cards_and_currencies,0.6254,5,Am I able to use my American Express to add money to my account balance?,supported_cards_and_currencies,0.7181
+My contactless tap isn't working at the grocery store.,contactless_not_working,0.8677,1,What can I do if contactless doesn't work?,contactless_not_working,0.636
+My contactless tap isn't working at the grocery store.,contactless_not_working,0.8677,2,The contactless I have won't work.,contactless_not_working,0.6346
+My contactless tap isn't working at the grocery store.,contactless_not_working,0.8677,3,I can't get a contactless payment to work.,contactless_not_working,0.6307
+My contactless tap isn't working at the grocery store.,contactless_not_working,0.8677,4,How do I troubleshoot when contactless doesn't work?,contactless_not_working,0.6282
+My contactless tap isn't working at the grocery store.,contactless_not_working,0.8677,5,Why isn't my contactless not working?,contactless_not_working,0.6227
