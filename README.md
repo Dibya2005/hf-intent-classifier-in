@@ -7,7 +7,7 @@
 
 An **end-to-end NLP pipeline** that automatically classifies customer support queries into specific banking intents using both classical machine learning and fine-tuned transformer models.
 
-## ✨ Project Highlights
+##  Project Highlights
 
 * **4 Trained Models:** Compares BERT-Tiny against Logistic Regression, Linear SVM, and Random Forest.
 * **High Accuracy:** Achieves **88.44% accuracy** (BERT-Tiny) and **87.56%** (Linear SVM).
@@ -16,7 +16,7 @@ An **end-to-end NLP pipeline** that automatically classifies customer support qu
 
 ---
 
-# 🚀 Quick Start
+# Quick Start
 
 Get the project running on your local machine in under two minutes.
 
